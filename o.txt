@@ -1,0 +1,108 @@
+
+
+
+    
+    
+    Department Details
+
+
+    
+    
+    Computer Science & Engineering
+    
+    Faculties
+    
+        Dr. Guru Prasad
+        Dr. Neha Tripathi
+        Dr. Sumit Pundir
+        Dr. Parul Madan
+        Mr. Akshay Rajput
+        Mr. Yogesh Lohumi
+        Mr. Sharath
+    
+    
+    Subject (Semester Wise)
+    
+       Semester 1
+         
+            Maths-1
+            Programming in c
+            Chemistry
+            Mechanical Engineering
+            Professional Communication
+        
+       
+        
+        Semester 2  
+            
+            Maths-2
+            Physics
+            Civil 
+            Professional Communication
+            Graphics Engineering
+        
+        
+    
+    
+    Course Details
+
+    
+    Operating System
+    
+  
+    
+      Introduction to Operating System
+      
+        An Operating System (OS) is system software that acts as an interface between the user and computer hardware.
+        It manages hardware resources like CPU, memory, storage, and I/O devices, while providing services such as
+        process execution, file handling, security, and user interaction. Examples include Windows, Linux, and macOS.
+      
+    
+  
+
+  
+    
+      Process Synchronization
+      
+        Process synchronization deals with coordinating multiple processes or threads that share common resources.
+        It ensures data consistency and prevents race conditions using mechanisms like mutexes, semaphores, monitors,
+        and critical sections. Proper synchronization is essential in multi-threaded and multi-core systems.
+      
+    
+  
+
+  
+    
+      Memory Management
+      
+        Memory management is the function of an operating system that handles allocation and deallocation of main memory.
+        It keeps track of memory usage, ensures efficient utilization, and prevents processes from interfering with each other.
+        Techniques include paging, segmentation, virtual memory, and swapping.
+      
+    
+  
+
+  
+    
+      File Management
+      
+        File management involves organizing, storing, retrieving, naming, sharing, and protecting files on storage devices.
+        The operating system provides a file system that defines how data is stored and accessed, supporting operations like
+        create, read, write, delete, and access control.
+      
+    
+  
+
+  
+    
+      Disk Management
+      
+        Disk management refers to the management of secondary storage devices such as hard drives and SSDs.
+        It includes disk scheduling, partitioning, formatting, free space management, and ensuring efficient data access.
+        Disk scheduling algorithms like FCFS, SSTF, SCAN, and C-SCAN optimize read/write performance.
+      
+    
+  
+
+
+
